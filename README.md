@@ -1,6 +1,6 @@
 # api-tester
 
-HTTP client with a collection tree, request editor, and response pane. Dark IDE chrome, IBM Plex Sans Condensed + Fira Code. Cyan is reserved for success status.
+A browser HTTP client with request collections, a request editor, environment variables, and a response pane.
 
 Seeded with an **httpbin** collection (`{{baseUrl}}` → `https://httpbin.org`). Headers and the URL interpolate `{{env}}` tokens. History keeps the last 40 exchanges in `localStorage`.
 
@@ -25,3 +25,7 @@ npm run preview
 - Unresolved `{{tokens}}` are blocked — they never fire a half-built request.
 
 ![api-tester](docs/bench.png)
+
+## Browser networking
+
+Requests are sent by the browser, so the target API must allow the page origin through CORS. An API that works in a terminal may still reject browser requests.
